@@ -1,0 +1,6 @@
+{
+  "name": "SmartIndex",
+  "description": "SmartIndex — File & Contact Indexing and Smart Search System powered by a custom C++17 DSA backend (Hash Table, AVL Tree, BST, Doubly Linked List, Stack & Max-Heap).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
